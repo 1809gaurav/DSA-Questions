@@ -26,12 +26,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/1809gaurav/DSA-Questions/tree/master/0005-longest-palindromic-substring) |
 | [0031-next-permutation](https://github.com/1809gaurav/DSA-Questions/tree/master/0031-next-permutation) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/1809gaurav/DSA-Questions/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 ## String
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/1809gaurav/DSA-Questions/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0005-longest-palindromic-substring](https://github.com/1809gaurav/DSA-Questions/tree/master/0005-longest-palindromic-substring) |
 | [0010-regular-expression-matching](https://github.com/1809gaurav/DSA-Questions/tree/master/0010-regular-expression-matching) |
 | [0014-longest-common-prefix](https://github.com/1809gaurav/DSA-Questions/tree/master/0014-longest-common-prefix) |
 | [1096-brace-expansion-ii](https://github.com/1809gaurav/DSA-Questions/tree/master/1096-brace-expansion-ii) |
@@ -45,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/1809gaurav/DSA-Questions/tree/master/0005-longest-palindromic-substring) |
 | [0010-regular-expression-matching](https://github.com/1809gaurav/DSA-Questions/tree/master/0010-regular-expression-matching) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/1809gaurav/DSA-Questions/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/1809gaurav/DSA-Questions/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
@@ -164,4 +167,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/1809gaurav/DSA-Questions/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/1809gaurav/DSA-Questions/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
