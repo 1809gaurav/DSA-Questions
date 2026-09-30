@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/1809gaurav/DSA-Questions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0005-longest-palindromic-substring](https://github.com/1809gaurav/DSA-Questions/tree/master/0005-longest-palindromic-substring) |
+| [0006-zigzag-conversion](https://github.com/1809gaurav/DSA-Questions/tree/master/0006-zigzag-conversion) |
 | [0010-regular-expression-matching](https://github.com/1809gaurav/DSA-Questions/tree/master/0010-regular-expression-matching) |
 | [0014-longest-common-prefix](https://github.com/1809gaurav/DSA-Questions/tree/master/0014-longest-common-prefix) |
 | [1096-brace-expansion-ii](https://github.com/1809gaurav/DSA-Questions/tree/master/1096-brace-expansion-ii) |
