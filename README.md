@@ -297,6 +297,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1267-count-servers-that-communicate](https://github.com/1809gaurav/DSA-Questions/tree/master/1267-count-servers-that-communicate) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/1809gaurav/DSA-Questions/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
+| [2076-process-restricted-friend-requests](https://github.com/1809gaurav/DSA-Questions/tree/master/2076-process-restricted-friend-requests) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -326,4 +327,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/1809gaurav/DSA-Questions/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
+## Graph Theory
+|  |
+| ------- |
+| [2076-process-restricted-friend-requests](https://github.com/1809gaurav/DSA-Questions/tree/master/2076-process-restricted-friend-requests) |
 <!---LeetCode Topics End-->
