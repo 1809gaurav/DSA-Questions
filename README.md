@@ -184,6 +184,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3727-maximum-alternating-sum-of-squares](https://github.com/1809gaurav/DSA-Questions/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/1809gaurav/DSA-Questions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/1809gaurav/DSA-Questions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/1809gaurav/DSA-Questions/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3886-sum-of-sortable-integers](https://github.com/1809gaurav/DSA-Questions/tree/master/3886-sum-of-sortable-integers) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/1809gaurav/DSA-Questions/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/1809gaurav/DSA-Questions/tree/master/3947-maximum-number-of-items-from-sale-ii) |
@@ -310,6 +311,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2778-sum-of-squares-of-special-elements](https://github.com/1809gaurav/DSA-Questions/tree/master/2778-sum-of-squares-of-special-elements) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/1809gaurav/DSA-Questions/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3886-sum-of-sortable-integers](https://github.com/1809gaurav/DSA-Questions/tree/master/3886-sum-of-sortable-integers) |
 ## Bit Manipulation
 |  |
