@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/1809gaurav/DSA-Questions/tree/master/0005-longest-palindromic-substring) |
 | [0011-container-with-most-water](https://github.com/1809gaurav/DSA-Questions/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/1809gaurav/DSA-Questions/tree/master/0015-3sum) |
+| [0016-3sum-closest](https://github.com/1809gaurav/DSA-Questions/tree/master/0016-3sum-closest) |
 | [0031-next-permutation](https://github.com/1809gaurav/DSA-Questions/tree/master/0031-next-permutation) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/1809gaurav/DSA-Questions/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [3983-subsequence-after-one-replacement](https://github.com/1809gaurav/DSA-Questions/tree/master/3983-subsequence-after-one-replacement) |
@@ -156,6 +157,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/1809gaurav/DSA-Questions/tree/master/0011-container-with-most-water) |
 | [0014-longest-common-prefix](https://github.com/1809gaurav/DSA-Questions/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/1809gaurav/DSA-Questions/tree/master/0015-3sum) |
+| [0016-3sum-closest](https://github.com/1809gaurav/DSA-Questions/tree/master/0016-3sum-closest) |
 | [0031-next-permutation](https://github.com/1809gaurav/DSA-Questions/tree/master/0031-next-permutation) |
 | [0035-search-insert-position](https://github.com/1809gaurav/DSA-Questions/tree/master/0035-search-insert-position) |
 | [1267-count-servers-that-communicate](https://github.com/1809gaurav/DSA-Questions/tree/master/1267-count-servers-that-communicate) |
@@ -214,6 +216,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/1809gaurav/DSA-Questions/tree/master/0015-3sum) |
+| [0016-3sum-closest](https://github.com/1809gaurav/DSA-Questions/tree/master/0016-3sum-closest) |
 | [1096-brace-expansion-ii](https://github.com/1809gaurav/DSA-Questions/tree/master/1096-brace-expansion-ii) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/1809gaurav/DSA-Questions/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/1809gaurav/DSA-Questions/tree/master/2089-find-target-indices-after-sorting-array) |
