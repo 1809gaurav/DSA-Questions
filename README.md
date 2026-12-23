@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/1809gaurav/DSA-Questions/tree/master/0002-add-two-numbers) |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/1809gaurav/DSA-Questions/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0023-merge-k-sorted-lists](https://github.com/1809gaurav/DSA-Questions/tree/master/0023-merge-k-sorted-lists) |
 | [0024-swap-nodes-in-pairs](https://github.com/1809gaurav/DSA-Questions/tree/master/0024-swap-nodes-in-pairs) |
 ## Math
@@ -39,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/1809gaurav/DSA-Questions/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/1809gaurav/DSA-Questions/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/1809gaurav/DSA-Questions/tree/master/0016-3sum-closest) |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/1809gaurav/DSA-Questions/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0031-next-permutation](https://github.com/1809gaurav/DSA-Questions/tree/master/0031-next-permutation) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/1809gaurav/DSA-Questions/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [3983-subsequence-after-one-replacement](https://github.com/1809gaurav/DSA-Questions/tree/master/3983-subsequence-after-one-replacement) |
