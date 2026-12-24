@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0007-reverse-integer](https://github.com/1809gaurav/DSA-Questions/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/1809gaurav/DSA-Questions/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/1809gaurav/DSA-Questions/tree/master/0013-roman-to-integer) |
+| [0319-bulb-switcher](https://github.com/1809gaurav/DSA-Questions/tree/master/0319-bulb-switcher) |
 | [0836-rectangle-overlap](https://github.com/1809gaurav/DSA-Questions/tree/master/0836-rectangle-overlap) |
 | [1201-ugly-number-iii](https://github.com/1809gaurav/DSA-Questions/tree/master/1201-ugly-number-iii) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/1809gaurav/DSA-Questions/tree/master/1401-circle-and-rectangle-overlapping) |
@@ -429,4 +430,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/1809gaurav/DSA-Questions/tree/master/2104-sum-of-subarray-ranges) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/1809gaurav/DSA-Questions/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
