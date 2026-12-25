@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/1809gaurav/DSA-Questions/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/1809gaurav/DSA-Questions/tree/master/0013-roman-to-integer) |
 | [0319-bulb-switcher](https://github.com/1809gaurav/DSA-Questions/tree/master/0319-bulb-switcher) |
+| [0672-bulb-switcher-ii](https://github.com/1809gaurav/DSA-Questions/tree/master/0672-bulb-switcher-ii) |
 | [0836-rectangle-overlap](https://github.com/1809gaurav/DSA-Questions/tree/master/0836-rectangle-overlap) |
 | [1201-ugly-number-iii](https://github.com/1809gaurav/DSA-Questions/tree/master/1201-ugly-number-iii) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/1809gaurav/DSA-Questions/tree/master/1401-circle-and-rectangle-overlapping) |
@@ -300,6 +301,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0301-remove-invalid-parentheses](https://github.com/1809gaurav/DSA-Questions/tree/master/0301-remove-invalid-parentheses) |
+| [0672-bulb-switcher-ii](https://github.com/1809gaurav/DSA-Questions/tree/master/0672-bulb-switcher-ii) |
 | [1096-brace-expansion-ii](https://github.com/1809gaurav/DSA-Questions/tree/master/1096-brace-expansion-ii) |
 | [1267-count-servers-that-communicate](https://github.com/1809gaurav/DSA-Questions/tree/master/1267-count-servers-that-communicate) |
 | [1992-find-all-groups-of-farmland](https://github.com/1809gaurav/DSA-Questions/tree/master/1992-find-all-groups-of-farmland) |
@@ -342,6 +344,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/1809gaurav/DSA-Questions/tree/master/0672-bulb-switcher-ii) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/1809gaurav/DSA-Questions/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 ## Binary Indexed Tree
 |  |
@@ -378,6 +381,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/1809gaurav/DSA-Questions/tree/master/0672-bulb-switcher-ii) |
 | [1267-count-servers-that-communicate](https://github.com/1809gaurav/DSA-Questions/tree/master/1267-count-servers-that-communicate) |
 | [1992-find-all-groups-of-farmland](https://github.com/1809gaurav/DSA-Questions/tree/master/1992-find-all-groups-of-farmland) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/1809gaurav/DSA-Questions/tree/master/3331-find-subtree-sizes-after-changes) |
